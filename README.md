@@ -201,10 +201,17 @@ Contains:
 # **Files Structure**
 
 ARM_TEMPLATE/
+
 [ --ADF ARM](ARM_TEMPLATE/adf_arm_template.zip)
+
 [ --ResourceGroup_ARM_Template](ARM_TEMPLATE/Resource_Group_Euro_International_Task.zip)
+
 SQL_DB/
+
 [ --Euro_Schema_Export.sql](SQL_DB/Euro_Schema_Export.sql)
+
 [ --SQL NOTEBOOK](SQL_DB/euro_sql_notebook.ipynb)
+
 Images/
+
 README.md
