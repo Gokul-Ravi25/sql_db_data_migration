@@ -90,6 +90,7 @@ Computed for the **most sold** product in the selected category.
 Resource link (For quick notebook view click on the first option or go with the second for requested sql file):
 
 [SQL Notebook](SQL_DB/euro_sql_notebook.ipynb)
+
 [Euro_Schema_Export.sql](SQL_DB/Euro_Schema_Export.sql)
 
 ---
@@ -202,7 +203,7 @@ Contains:
 
 ARM_TEMPLATE/
 
-[ --ADF ARM](ARM_TEMPLATE/adf_arm_template.zip)
+[ --ADF_ARM](ARM_TEMPLATE/adf_arm_template.zip)
 
 [ --ResourceGroup_ARM_Template](ARM_TEMPLATE/Resource_Group_Euro_International_Task.zip)
 
